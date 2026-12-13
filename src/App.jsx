@@ -110,8 +110,7 @@ function HomePage() {
   }
 }, [])
 
-  // باقي JSX ديال الموقع كيبقى هنا
-  
+//rest of the site  
   return (
  <>
     <div className="scroll-progress"></div>
