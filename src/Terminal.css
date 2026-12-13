@@ -1,0 +1,105 @@
+
+.terminal-section {
+  padding: 110px 10%;
+  background: #000;
+  color: white;
+}
+
+.terminal-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #292929;
+  color: #777;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.terminal-window {
+  margin: 80px auto 0;
+  max-width: 850px;
+  border: 1px solid #333;
+  background: #050505;
+  box-shadow: 0 20px 80px rgba(255,255,255,0.03);
+}
+
+.terminal-bar {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 22px;
+  border-bottom: 1px solid #292929;
+  color: #888;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.terminal-body {
+  min-height: 260px;
+  padding: 25px;
+  font-family: monospace;
+  font-size: 13px;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
+}
+
+.terminal-body p {
+  color: #aaa;
+  margin: 0 0 8px;
+}
+
+.terminal-body form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 15px;
+}
+
+.terminal-body label {
+  color: white;
+  white-space: nowrap;
+}
+
+.terminal-body input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  font-family: monospace;
+  font-size: 13px;
+  caret-color: white;
+}
+
+.terminal-hint {
+  max-width: 850px;
+  margin: 20px auto 0;
+  color: #666;
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-align: right;
+}
+
+@media (max-width: 650px) {
+  .terminal-section {
+    padding: 80px 7%;
+  }
+
+  .terminal-heading {
+    font-size: 8px;
+  }
+
+  .terminal-window {
+    margin-top: 50px;
+  }
+
+  .terminal-body {
+    padding: 18px;
+    font-size: 11px;
+  }
+
+  .terminal-body input {
+    font-size: 11px;
+  }
+}

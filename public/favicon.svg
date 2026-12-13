@@ -1,0 +1,6 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="18" fill="#000"></rect>
+  <text x="50" y="59" font-family="Arial, sans-serif" font-size="39" font-weight="900" letter-spacing="-3" text-anchor="middle" fill="#fff">H.</text>
+  <path d="M68 68 L82 68" stroke="#777" stroke-width="2"></path>
+</svg>

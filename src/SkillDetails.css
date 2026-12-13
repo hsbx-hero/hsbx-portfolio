@@ -1,0 +1,143 @@
+
+.skill-detail {
+  min-height: 100vh;
+  background: #000;
+  color: #fff;
+  padding: 0 8%;
+  font-family: Arial, sans-serif;
+}
+
+.detail-nav {
+  height: 85px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #242424;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.detail-nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.detail-nav span {
+  color: #777;
+}
+
+.detail-hero {
+  padding: 120px 0 100px;
+  max-width: 850px;
+}
+
+.detail-hero > p:first-child,
+.detail-label {
+  color: #888;
+  font-size: 11px;
+  letter-spacing: 3px;
+}
+
+.detail-hero h1 {
+  font-size: clamp(65px, 12vw, 150px);
+  letter-spacing: -8px;
+  margin: 25px 0;
+}
+
+.detail-hero h2 {
+  font-size: 22px;
+  font-weight: 400;
+  color: #aaa;
+}
+
+.detail-hero > p:last-child {
+  max-width: 550px;
+  color: #777;
+  line-height: 1.8;
+  margin-top: 25px;
+}
+
+.technology-list {
+  padding: 50px 0;
+  border-top: 1px solid #242424;
+}
+
+.technology-item {
+  display: grid;
+  grid-template-columns: 60px 1fr;
+  gap: 25px;
+  padding: 40px 0;
+  border-bottom: 1px solid #242424;
+}
+
+.technology-item > span {
+  color: #666;
+  font-size: 12px;
+}
+
+.technology-item h3 {
+  font-size: 30px;
+  margin: 0 0 15px;
+}
+
+.technology-item p {
+  color: #888;
+  line-height: 1.7;
+  max-width: 600px;
+}
+
+.technology-use strong {
+  display: block;
+  color: #fff;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.detail-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 35px 0;
+  border-top: 1px solid #242424;
+  font-size: 10px;
+  letter-spacing: 2px;
+}
+
+.detail-footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.detail-footer span {
+  color: #666;
+}
+
+@media (max-width: 650px) {
+  .skill-detail {
+    padding: 0 6%;
+  }
+
+  .detail-hero {
+    padding: 90px 0 70px;
+  }
+
+  .detail-hero h1 {
+    letter-spacing: -4px;
+  }
+
+  .technology-item {
+    grid-template-columns: 30px 1fr;
+    gap: 15px;
+  }
+
+  .technology-item h3 {
+    font-size: 24px;
+  }
+
+  .detail-footer {
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+}
