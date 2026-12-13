@@ -1,4 +1,5 @@
 import { useEffect, useState, useCallback } from 'react'
+import { Analytics } from '@vercel/analytics/react'
 import Loader from './Loader'
 import './App.css'
 import { Routes, Route, Link } from 'react-router-dom'
@@ -400,10 +401,13 @@ function HomePage() {
 
 function App() {
   return (
-    <Routes>
-      <Route path="/" element={<HomePage />} />
-      <Route path="/skills/:category" element={<SkillDetails />} />
-    </Routes>
+    <>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/skills/:category" element={<SkillDetails />} />
+      </Routes>
+      <Analytics />
+    </>
   )
 }
 
