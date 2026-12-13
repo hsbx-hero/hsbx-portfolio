@@ -4,6 +4,7 @@ import './App.css'
 import { Routes, Route, Link } from 'react-router-dom'
 import SkillDetails from './SkillDetails'
 import Terminal from './Terminal'
+import { Analytics } from '@vercel/analytics/react'
 
 function magneticMove(e) {
   const button = e.currentTarget
@@ -398,13 +399,19 @@ function HomePage() {
   )
 }
 
+
 function App() {
   return (
-    <Routes>
-      <Route path="/" element={<HomePage />} />
-      <Route path="/skills/:category" element={<SkillDetails />} />
-    </Routes>
+    <>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/skills/:category" element={<SkillDetails />} />
+      </Routes>
+
+      <Analytics />
+    </>
   )
 }
+
 
 export default App
